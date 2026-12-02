@@ -2,14 +2,6 @@
 
 ¡Bienvenido al repositorio oficial del proyecto **Origen**! Este sitio web ha sido diseñado y desarrollado en el marco del *Taller de Desarrollo Web Frontend con IA*. El proyecto ha sido abordado bajo la modalidad de trabajo en parejas, aplicando metodologías ágiles, enfoque *Mobile-First*, diseño responsivo nativo y asistencia avanzada mediante Ingeniería de Prompts con Inteligencia Artificial.
 
-
-## 🔗 Historial de Conversaciones y Prompts (Evidencias)
-Para garantizar la transparencia y el cumplimiento de los requisitos del taller, se adjuntan los accesos directos a los hilos de conversación completos con la IA:
-
-https://claude.ai/share/cd829890-a494-43a1-a72c-6b76c12d913d
-https://claude.ai/share/7cdac47c-6051-4de2-a27b-723d105b1371
-
-
 ## 📊 Vista General y Estructura de la Propuesta
 
 **Infusión – Código Cafeinado** es una tienda y cafetería de especialidad ubicada estratégicamente dentro de un entorno de oficinas y coworking. Su propósito fundamental es optimizar y enriquecer la experiencia diaria de profesionales, desarrolladores y estudiantes durante sus jornadas de alta exigencia mental. 
